@@ -1,6 +1,6 @@
 # Meta-Bayesian Active Learning with Uncertainty Calibration
 
-> A research-grade Python system that learns which data points to query next — guided not only by **how uncertain** the model is, but by **how reliably calibrated** that uncertainty is.
+> A Python system that learns which data points to query next — guided not only by **how uncertain** the model is, but by **how reliably calibrated** that uncertainty is.
 
 ---
 
